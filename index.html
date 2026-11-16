@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EducaFuturo — Cursos e faculdades perto de você</title>
+    <meta
+      name="description"
+      content="Encontre cursos de faculdades públicas e privadas perto de Santa Terezinha de Itaipu, compare preços e conheça as profissões."
+    />
+    <meta property="og:title" content="EducaFuturo — Cursos e faculdades perto de você" />
+    <meta property="og:description" content="Compare cursos, preços e faculdades da região Oeste do Paraná." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>document.documentElement.classList.add("has-intro", "intro-on");</script>
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="paper-fx" id="paperFx" aria-hidden="true">
+      <div class="paper-vignette" id="paperVignette"></div>
+      <div class="paper-stains" id="paperStains"></div>
+      <div class="paper-grain"></div>
+      <div class="ink-layer" id="inkLayer"></div>
+    </div>
+    <div class="intro-runway" id="introRunway" aria-hidden="true"></div>
+    <div class="intro-stage" id="introStage" aria-hidden="true">
+      <div class="intro-title" id="introTitle">
+        <div class="intro-title-inner">SEJA BEM-VINDO</div>
+        <span class="intro-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 9l7 7 7-7"/><path d="M5 4l7 7 7-7" opacity="0.45"/></svg></span>
+      </div>
+      <div class="intro-scene" id="introScene">
+        <div class="intro-rig" id="introRig">
+          <div class="intro-shadow" id="introShadow"></div>
+          <div class="book" id="introBook">
+            <div class="face b-back-in"></div>
+            <div class="face b-back-out leather">
+              <div class="foil-frame"><span class="foil-rule"></span><div class="back-title foil">2º Técnico CCM Arcângelo Nandi</div><span class="foil-rule"></span></div>
+            </div>
+            <div class="face b-spine"><span class="spine-title foil">EducaFuturo</span></div>
+            <div class="face b-top"></div>
+            <div class="face b-bot"></div>
+            <div class="face b-fore"></div>
+            <div class="face b-page">
+              <div class="page-copy"><span class="page-rule"></span><h3>Cursos e faculdades perto de você</h3><p>Compare cursos, preços e faculdades da região Oeste do Paraná.</p><span class="page-rule"></span></div>
+            </div>
+            <div class="b-cover" id="introCover">
+              <div class="face cover-out leather">
+                <div class="foil-frame"><span class="intro-emblem"></span><div class="cover-title foil">EducaFuturo</div><span class="foil-rule"></span></div>
+              </div>
+              <div class="face cover-in leather">
+                <div class="leaf"><div class="page-copy"><span class="intro-emblem"></span><div class="page-brand">EducaFuturo</div><span class="page-rule"></span><p>Santa Terezinha de Itaipu e região</p></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="intro-skip" id="introSkip">Pular introdução</button>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="header-inner">
+          <a href="#/" class="brand">
+            <span class="brand-mark" id="brandMark"></span>
+            <span class="brand-text">
+              EducaFuturo
+              <span class="brand-region">Santa Terezinha de Itaipu e região</span>
+            </span>
+          </a>
+          <nav class="main-nav" id="mainNav">
+            <a href="#/" data-nav="inicio">Início</a>
+            <a href="#/cursos" data-nav="cursos">Curso</a>
+            <a href="#/faculdades" data-nav="faculdades">Faculdades</a>
+            <a href="#/dicas" data-nav="dicas">Dicas</a>
+          </nav>
+          <div class="header-actions"></div>
+        </div>
+      </header>
+
+      <main class="site-main" id="app"></main>
+
+      <footer class="site-footer">
+        EducaFuturo — feito para estudantes de Santa Terezinha de Itaipu e da região Oeste do Paraná.
+      </footer>
+    </div>
+
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
