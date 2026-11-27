@@ -118,8 +118,35 @@ const ICONS = {
       ],
       "cidades": [
         "Foz do Iguaçu",
-        "Toledo"
-      ],
+        "Toledo",
+        "Curitiba",
+        "Assis Chateaubriand",
+        "Astorga",
+        "Barracão",
+        "Campo Largo",
+        "Capanema",
+        "Cascavel",
+        "Colombo",
+        "Coronel Vivida",
+        "Goioerê",
+        "Irati",
+        "Ivaiporã",
+        "Jacarezinho",
+        "Jaguariaíva",
+        "Londrina",
+        "Palmas",
+        "Paranaguá",
+        "Paranavaí",
+        "Pinhais",
+        "Pitanga",
+        "Quedas do Iguaçu",
+        "Telêmaco Borba",
+        "Umuarama",
+        "União da Vitória"
+      
+      ,
+        "Arapongas"
+    ],
       "bio": "Instituto federal de educação profissional, científica e tecnológica, com campi em diversas cidades do estado."
     },
     "uffs": {
@@ -128,7 +155,9 @@ const ICONS = {
       "nomeCompleto": "Universidade Federal da Fronteira Sul",
       "tipo": "Pública",
       "cidades": [
-        "Realeza"
+        "Realeza",
+        "Laranjeiras do Sul"
+      
       ],
       "bio": "Universidade federal multicampi criada para atender a região da Fronteira Sul, com unidades no Paraná, Santa Catarina e Rio Grande do Sul."
     },
@@ -420,7 +449,9 @@ const ICONS = {
         "Campo Mourão",
         "Paranaguá",
         "Paranavaí",
-        "União da Vitória"
+        "União da Vitória",
+        "São José dos Pinhais"
+      
       ],
       "bio": "Universidade pública estadual multicampi do Paraná, que atende estudantes da região Oeste do Paraná. Confirme no site oficial os cursos e campi disponíveis."
     },
@@ -443,7 +474,10 @@ const ICONS = {
         "Maringá",
         "Umuarama",
         "Porto Rico",
-        "Cianorte"
+        "Cianorte",
+        "Goioerê",
+        "Cidade Gaúcha"
+      
       ],
       "bio": "Instituição pública de ensino superior com atuação em Maringá, Umuarama, Porto Rico e Cianorte, conforme os cursos informados neste site. Confirme no site oficial os cursos, campi e condições de ingresso."
     },
@@ -464,7 +498,9 @@ const ICONS = {
       "tipo": "Pública",
       "cidades": [
         "Guarapuava",
-        "Irati"
+        "Irati",
+        "Prudentópolis"
+      
       ],
       "bio": "Instituição pública de ensino superior com atuação em Guarapuava e Irati, conforme os cursos informados neste site. Confirme no site oficial os cursos, campi e condições de ingresso."
     },
@@ -1095,7 +1131,16 @@ const ICONS = {
           "precoOrdem": null,
           "modalidade": "Presencial"
         }
-      ]
+      ,
+        {
+            "instId": "ifpr",
+            "cidade": "Palmas",
+            "duracao": "5 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        }
+    ]
     },
     {
       "id": "computacao",
@@ -1552,7 +1597,16 @@ const ICONS = {
           "precoOrdem": 180,
           "modalidade": "EAD"
         }
-      ]
+      ,
+        {
+            "instId": "ifpr",
+            "cidade": "Pinhais",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        }
+    ]
     },
     {
       "id": "enfermagem",
@@ -2145,7 +2199,16 @@ const ICONS = {
           "precoOrdem": 250,
           "modalidade": "EAD"
         }
-      ]
+      ,
+        {
+            "instId": "ifpr",
+            "cidade": "Palmas",
+            "duracao": "5 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        }
+    ]
     },
     {
       "id": "administracao",
@@ -2793,7 +2856,32 @@ const ICONS = {
           "precoOrdem": 150,
           "modalidade": "EAD"
         }
-      ]
+      ,
+        {
+            "instId": "ifpr",
+            "cidade": "Palmas",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "Pinhais",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        }
+    ,
+      {
+        "instId": "unioeste",
+        "cidade": "Francisco Beltrão",
+        "duracao": "4 anos",
+        "preco": "Gratuito",
+        "precoOrdem": 0,
+        "modalidade": "Presencial"
+      }]
     },
     {
       "id": "producao",
@@ -3128,7 +3216,40 @@ const ICONS = {
           "precoOrdem": 150,
           "modalidade": "Semipresencial"
         }
-      ]
+      ,
+        {
+            "instId": "ifpr",
+            "cidade": "Astorga",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "Colombo",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "Curitiba",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "Pitanga",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        }
+    ]
     },
     {
       "id": "veterinaria",
@@ -4571,7 +4692,40 @@ const ICONS = {
           "precoOrdem": 350,
           "modalidade": "EAD"
         }
-      ]
+      ,
+        {
+            "instId": "ifpr",
+            "cidade": "Palmas",
+            "duracao": "5 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "Irati",
+            "duracao": "5 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "Ivaiporã",
+            "duracao": "5 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "União da Vitória",
+            "duracao": "5 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        }
+    ]
     },
     {
       "id": "sistemas",
@@ -4588,11 +4742,20 @@ const ICONS = {
       ],
       "universidades": [
         {
-          "instId": "ifpr",
-          "duracao": "4 anos",
-          "preco": "Gratuito",
-          "precoOrdem": 0,
-          "modalidade": "Presencial"
+            "instId": "ifpr",
+            "cidade": "Palmas",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "Ivaiporã",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
         },
         {
           "instId": "utfpr",
@@ -4817,7 +4980,24 @@ const ICONS = {
           "precoOrdem": null,
           "modalidade": "Presencial"
         }
-      ]
+      ,
+        {
+            "instId": "ifpr",
+            "cidade": "Irati",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "Paranavaí",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        }
+    ]
     },
     {
       "id": "matematica",
@@ -5054,7 +5234,24 @@ const ICONS = {
           "precoOrdem": 150,
           "modalidade": "Semipresencial"
         }
-      ]
+      ,
+        {
+            "instId": "ifpr",
+            "cidade": "Campo Largo",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "Capanema",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        }
+    ]
     },
     {
       "id": "ia",
@@ -5373,7 +5570,56 @@ const ICONS = {
           "precoOrdem": 180,
           "modalidade": "Semipresencial"
         }
-      ]
+      ,
+        {
+            "instId": "ifpr",
+            "cidade": "Cascavel",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "Irati",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "Jacarezinho",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "Paranavaí",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "Pitanga",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "Umuarama",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        }
+    ]
     },
     {
       "id": "medicina",
@@ -6351,7 +6597,16 @@ const ICONS = {
           "precoOrdem": 1100,
           "modalidade": "Presencial"
         }
-      ]
+      ,
+        {
+            "instId": "ifpr",
+            "cidade": "Paranaguá",
+            "duracao": "5 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        }
+    ]
     },
     {
       "id": "eletrica",
@@ -6537,7 +6792,32 @@ const ICONS = {
           "precoOrdem": 400,
           "modalidade": "Semipresencial"
         }
-      ]
+      ,
+        {
+            "instId": "ifpr",
+            "cidade": "Campo Largo",
+            "duracao": "5 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "Paranavaí",
+            "duracao": "5 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "Telêmaco Borba",
+            "duracao": "5 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        }
+    ]
     },
     {
       "id": "engcomputacao",
@@ -6968,7 +7248,16 @@ const ICONS = {
           "precoOrdem": 180,
           "modalidade": "EAD"
         }
-      ]
+      ,
+        {
+            "instId": "ifpr",
+            "cidade": "Telêmaco Borba",
+            "duracao": "5 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        }
+    ]
     },
     {
       "id": "contabeis",
@@ -7586,7 +7875,24 @@ const ICONS = {
           "precoOrdem": 140,
           "modalidade": "EAD"
         }
-      ]
+      ,
+        {
+            "instId": "ifpr",
+            "cidade": "Curitiba",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "Palmas",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        }
+    ]
     },
     {
       "id": "hotelaria",
@@ -7938,7 +8244,23 @@ const ICONS = {
           "precoOrdem": 150,
           "modalidade": "EAD"
         }
-      ]
+      ,
+      {
+        "instId": "unioeste",
+        "cidade": "Cascavel",
+        "duracao": "4 anos",
+        "preco": "Gratuito",
+        "precoOrdem": 0,
+        "modalidade": "Presencial"
+      },
+      {
+        "instId": "unioeste",
+        "cidade": "Marechal Cândido Rondon",
+        "duracao": "4 anos",
+        "preco": "Gratuito",
+        "precoOrdem": 0,
+        "modalidade": "Presencial"
+      }]
     },
     {
       "id": "arquitetura",
@@ -8396,7 +8718,16 @@ const ICONS = {
           "precoOrdem": 300,
           "modalidade": "EAD"
         }
-      ]
+      ,
+        {
+            "instId": "ifpr",
+            "cidade": "Umuarama",
+            "duracao": "5 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        }
+    ]
     },
     {
       "id": "biologicas",
@@ -9014,7 +9345,32 @@ const ICONS = {
           "precoOrdem": 150,
           "modalidade": "EAD"
         }
-      ]
+      ,
+        {
+            "instId": "ifpr",
+            "cidade": "Londrina",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "Palmas",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        },
+        {
+            "instId": "ifpr",
+            "cidade": "Umuarama",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        }
+    ]
     },
     {
       "id": "optometria",
@@ -9889,7 +10245,16 @@ const ICONS = {
           "precoOrdem": 180,
           "modalidade": "EAD"
         }
-      ]
+      ,
+        {
+            "instId": "ifpr",
+            "cidade": "Palmas",
+            "duracao": "4 anos",
+            "preco": "Gratuito",
+            "precoOrdem": 0,
+            "modalidade": "Presencial"
+        }
+    ]
     },
     {
       "id": "logistica",
