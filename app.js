@@ -3,8 +3,6 @@
 /* ---------------- Ícones ---------------- */
 const ICON_SEARCH = `<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>`;
 const ICON_CHEVRON = `<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>`;
-const ICON_MOON = `<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>`;
-const ICON_SUN = `<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5v2.5M12 19v2.5M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2.5 12H5M19 12h2.5M4.2 19.8L6 18M18 6l1.8-1.8"/></svg>`;
 const ICON_EXTERNAL = `<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/></svg>`;
 const ICON_HAT = `<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg>`;
 
@@ -139,7 +137,7 @@ function courseCardHTML(c, preferPublica) {
     : o.precoOrdem == null || /\/\s*mês|^consulte|^estimativa/i.test(o.preco)
     ? `<span class="price">${esc(o.preco)}</span>`
     : `<span class="price paid">${esc(o.preco)}<small>/mês</small></span>`;
-  const cidade = o.cidade || (o.modalidade === "EAD" ? "EAD" : inst.cidades[0]);
+  const cidade = o.cidade || (o.modalidade === "EAD" ? "EAD" : (inst.cidades && inst.cidades.length === 1 ? inst.cidades[0] : "Campus não especificado"));
   return `
     <a href="#/curso/${c.id}" class="course-card">
       <div class="card-media" style="background:${gradOf(c)}">
@@ -253,7 +251,7 @@ function pageHome() {
       <div class="hero-inner">
         <div class="hero-copy">
           <h1>Encontre o curso<br />que combina com<br /><span class="accent">o seu futuro</span></h1>
-          <p>Explore cursos de faculdades públicas e privadas perto de Santa Terezinha de Itaipu, compare preços, conheça as profissões no mercado e escolha o melhor caminho para seu futuro!</p>
+          <p>Explore cursos de faculdades públicas e privadas em todo o Paraná, compare preços, conheça as profissões no mercado e escolha o melhor caminho para seu futuro!</p>
         </div>
         ${heroHTML()}
       </div>
@@ -308,13 +306,17 @@ function instChipHTML(id) {
 
 /* Seção "Não encontrou o curso?" da página de cada faculdade: usa o campo "site" da própria instituição */
 function siteOficialSectionHTML(inst) {
-  if (!inst.site) return "";
+  const link = inst.site || `https://www.google.com/search?q=${encodeURIComponent(inst.nome + " site oficial")}`;
+  const label = inst.site ? "Site oficial" : "Pesquisar site oficial";
+  const description = inst.site
+    ? "Confira todos os cursos disponíveis no site oficial desta faculdade."
+    : "O link oficial ainda não foi confirmado. Pesquise para encontrar o site da instituição.";
   return `<div class="more-courses">
     <h2>Não encontrou o curso que procura?</h2>
-    <p>Confira todos os cursos disponíveis no site oficial desta faculdade.</p>
+    <p>${description}</p>
     <div class="more-courses-links">
-      <a href="${esc(inst.site)}" target="_blank" rel="noopener noreferrer" class="more-courses-link" aria-label="Site oficial de ${esc(inst.nome)} (abre em nova aba)">
-        Site oficial ${ICON_EXTERNAL}
+      <a href="${esc(link)}" target="_blank" rel="noopener noreferrer" class="more-courses-link" aria-label="${label} de ${esc(inst.nome)} (abre em nova aba)">
+        ${label} ${ICON_EXTERNAL}
       </a>
     </div>
   </div>`;
@@ -379,10 +381,11 @@ function pageCurso(id) {
           ${ofertasUnicas(c).map((u) => {
             const inst = INSTITUTIONS[u.instId];
             const gratuito = u.precoOrdem === 0;
+            const precoDesconhecido = u.precoOrdem == null || /^consulte|^estimativa/i.test(String(u.preco || ""));
             const valor = esc(precoComMes(u));
             return `<a href="#/faculdade/${u.instId}" class="uni-offer-card">
               <div><strong>${esc(inst.nome)}</strong></div>
-              <div class="uni-offer-meta"><span>${esc(u.modalidade)}</span><span>${esc(u.duracao)}</span><span>${gratuito ? "Gratuito" : "Pago"}</span>${gratuito ? "" : `<span>${valor}</span>`}</div>
+              <div class="uni-offer-meta"><span>${esc(u.modalidade)}</span><span>${esc(u.duracao)}</span><span>${gratuito ? "Gratuito" : precoDesconhecido ? "Preço não informado" : "Pago"}</span>${gratuito ? "" : `<span>${valor}</span>`}</div>
             </a>`;
           }).join("")}
         </div>
@@ -444,7 +447,7 @@ function pageDicas() {
 
 /* ---------------- Roteador por hash ---------------- */
 const TITLES = {
-  inicio: "EducaFuturo — Cursos e faculdades perto de você",
+  inicio: "EducaFuturo — Cursos e faculdades no Paraná",
   cursos: "Todos os cursos — EducaFuturo",
   faculdades: "Faculdades no Paraná — EducaFuturo",
   dicas: "Dicas para estudantes — EducaFuturo",
