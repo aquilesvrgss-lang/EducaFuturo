@@ -242,10 +242,10 @@ document.addEventListener("error", (e) => { const t = e.target; if (t.matches &&
 /* ---------------- Páginas ---------------- */
 const MARKS = { unioeste: "#0f1e3d", unila: "#2f5ff6", utfpr: "#b45309", uniamerica: "#0e7490", ifpr: "#166534" };
 const DESTAQUE_INST = ["unioeste", "unila", "utfpr", "uniamerica", "ifpr"];
+const DESTAQUE_CURSOS = ["medicina", "direito", "administracao", "letras"];
 
 function pageHome() {
-  const filtrados = applyFilters(filters).filter(cursoTemPublica);
-  const destaques = (filtrados.length ? filtrados : COURSES.filter(cursoTemPublica)).slice(0, 4);
+  const destaques = DESTAQUE_CURSOS.map((id) => COURSES.find((c) => c.id === id)).filter(Boolean);
   return `
     <section class="hero">
       <div class="hero-inner">
