@@ -65,6 +65,7 @@ const INSTITUTIONS = {
   },
   "ufpr": {
     "nome": "UFPR",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Logo_oficial_da_UFPR_%28fundo_branco%29.svg/250px-Logo_oficial_da_UFPR_%28fundo_branco%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
     "nomeCompleto": "Universidade Federal do Paraná",
     "tipo": "Pública",
     "cidades": [
@@ -123,6 +124,7 @@ const INSTITUTIONS = {
   },
   "uffs": {
     "nome": "UFFS",
+    "imagem": "https://assets.infra.grancursosonline.com.br/projeto/uffs-universidade-federal-da-fronteira-sul.png",
     "nomeCompleto": "Universidade Federal da Fronteira Sul",
     "tipo": "Pública",
     "cidades": [
@@ -133,7 +135,7 @@ const INSTITUTIONS = {
   "uab": {
     "nome": "Polos UAB",
     "site": "https://uab.foz.pr.gov.br/",
-    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNYa3zchiLv8FVXqaTCUC0nWh-Xd4p7ZKUjD6MleotIANzoS5t3Gbelr0&s=10",
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiOQPHS6mWTmJsp4aHN1aEShCWkN2R8RtdxTm0XbonEOOYdpU2zhb3pds&s=10",
     "nomeCompleto": "Universidade Aberta do Brasil",
     "tipo": "Pública",
     "cidades": [
@@ -143,6 +145,7 @@ const INSTITUTIONS = {
   },
   "fag": {
     "nome": "Centro Universitário FAG",
+    "imagem": "https://images.educamaisbrasil.com.br/content/superior/instituicao/logo/g/centro-universitario-fag.png",
     "nomeCompleto": "Fundação Assis Gurgacz (e extensão FAG Rondon)",
     "tipo": "Privada",
     "cidades": [
@@ -153,6 +156,7 @@ const INSTITUTIONS = {
   },
   "univel": {
     "nome": "Centro Universitário Univel",
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTacrID4u7obdCQH9llFMqZN1eaHrKp7KJVnYCIif72tw&s=10",
     "tipo": "Privada",
     "cidades": [
       "Cascavel"
@@ -161,6 +165,7 @@ const INSTITUTIONS = {
   },
   "unipar": {
     "nome": "UNIPAR",
+    "imagem": "https://www.unipar.br/media/original_images/unipar_ld_schema_logo.png",
     "nomeCompleto": "Universidade Paranaense",
     "tipo": "Privada",
     "cidades": [
@@ -176,6 +181,7 @@ const INSTITUTIONS = {
   },
   "pucpr": {
     "nome": "PUCPR",
+    "imagem": "https://cdn.cookielaw.org/logos/c3f9b2c6-6e02-4c7e-a5ce-b8fdf03280c1/93559f54-c046-4574-896f-0f613cac1ee3/11f4243e-c2f9-4625-aac5-66589cc9e04d/logo_pucpr_horizontal_rgb.png",
     "nomeCompleto": "Pontifícia Universidade Católica do Paraná",
     "tipo": "Privada",
     "cidades": [
@@ -269,7 +275,7 @@ const INSTITUTIONS = {
   },
   "cruzeirodosul": {
     "nome": "Cruzeiro do Sul Virtual",
-    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0Dz0P3YmdXrzSC5HcR_dqmELEi5m74CTPs6H5CN-rB_PLmdtB3kBRMrYU&s=10",
+    "imagem": "https://static.wixstatic.com/media/1e9999_d13a072e8fcf493fb353d7017ede79ea~mv2.jpeg/v1/fill/w_1600,h_1600,al_c,q_90/WhatsApp%20Image%202025-05-16%20at%2013.47.36.jpeg",
     "site": "https://www.cruzeirodosulvirtual.com.br/",
     "nomeCompleto": "Cruzeiro do Sul Virtual (ensino a distância)",
     "tipo": "Privada",
@@ -295,6 +301,7 @@ const INSTITUTIONS = {
   },
   "unimeo": {
     "nome": "UNIMEO / CTESOP",
+    "imagem": "https://yt3.googleusercontent.com/ytc/AIdro_kguumSEtSQTC5Zd0-ij_3_VsK7FrD8F7vm6tgy0XO0aQ=s900-c-k-c0x00ffffff-no-rj",
     "nomeCompleto": "Centro Técnico-Educacional Superior do Oeste Paranaense (mantida pela UNIMEO)",
     "tipo": "Privada",
     "cidades": [
@@ -329,6 +336,7 @@ const INSTITUTIONS = {
   },
   "santacruz": {
     "nome": "Centro Universitário Santa Cruz",
+    "imagem": "https://santacruz.br/wp-content/uploads/2024/04/cropped-logo-santa-cruz.png",
     "site": "https://santacruz.br/",
     "tipo": "Privada",
     "cidades": [
@@ -339,7 +347,7 @@ const INSTITUTIONS = {
   "cesufoz": {
     "nome": "Cesufoz",
     "site": "https://www.cesufoz.edu.br/",
-    "imagem": "https://play-lh.googleusercontent.com/sJFOHk8bBhTdlD3fQptChpghBbwkuqkYHyEFWYIBwAIhrtMutEVXV9v_KhJ_vwfXIe2n1F9qqXheYxQzWcSHsA=w240-h480-rw",
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMC5wfKfKPpa9JUR7sezInSdNBox9h1OuWX8SzwoMAIsuCjPLSV7IAgbE&s=10",
     "nomeCompleto": "Centro de Ensino Superior de Foz do Iguaçu",
     "tipo": "Privada",
     "ingresso": [
@@ -418,6 +426,7 @@ const INSTITUTIONS = {
   },
   "uel": {
     "nome": "UEL",
+    "imagem": "https://portal.uel.br/wp-content/themes/portal-wordpress-uel/assets/Logo%20Color%20Vertical.png",
     "nomeCompleto": "Universidade Estadual de Londrina",
     "tipo": "Pública",
     "cidades": [
@@ -427,6 +436,7 @@ const INSTITUTIONS = {
   },
   "uem": {
     "nome": "UEM",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ef/UEM_png.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original",
     "nomeCompleto": "Universidade Estadual de Maringá",
     "tipo": "Pública",
     "cidades": [
@@ -439,6 +449,7 @@ const INSTITUTIONS = {
   },
   "uepg": {
     "nome": "UEPG",
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Logo_State_University_of_Ponta_Grossa.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original",
     "nomeCompleto": "Universidade Estadual de Ponta Grossa",
     "tipo": "Pública",
     "cidades": [
@@ -448,6 +459,7 @@ const INSTITUTIONS = {
   },
   "unicentro": {
     "nome": "UNICENTRO",
+    "imagem": "https://www3.unicentro.br/wp-content/uploads/revslider/organizacao/logo_Unicentro_cor-011.png",
     "nomeCompleto": "Universidade Estadual do Centro-Oeste",
     "tipo": "Pública",
     "cidades": [
@@ -458,6 +470,7 @@ const INSTITUTIONS = {
   },
   "uenp": {
     "nome": "UENP",
+    "imagem": "https://fmewqqtibimzwyrwqjua.supabase.co/storage/v1/object/public/instituicoes/uenp-pr.jpg",
     "nomeCompleto": "Universidade Estadual do Norte do Paraná",
     "tipo": "Pública",
     "cidades": [
@@ -467,17 +480,9 @@ const INSTITUTIONS = {
     ],
     "bio": "Instituição pública de ensino superior com atuação em Cornélio Procópio, Bandeirantes e Jacarezinho, conforme os cursos informados neste site. Confirme no site oficial os cursos, campi e condições de ingresso."
   },
-  "udesc": {
-    "nome": "UDESC / ESAG",
-    "nomeCompleto": "UDESC / ESAG (opção pública estadual na divisa de região)",
-    "tipo": "Pública",
-    "cidades": [
-      "Florianópolis"
-    ],
-    "bio": "Instituição pública de ensino superior com atuação em Florianópolis, conforme os cursos informados neste site. Confirme no site oficial os cursos, campi e condições de ingresso."
-  },
   "fae": {
     "nome": "FAE Centro Universitário",
+    "imagem": "https://media.licdn.com/dms/image/v2/C4D0BAQE2-L3YXf4aIg/company-logo_200_200/company-logo_200_200/0/1678303756329/fae_centro_universitario_logo?e=2147483647&v=beta&t=O5FESTxRhsU50uuDGSnSHsGuqSEEWb8m0BW1AZYL1ZU",
     "tipo": "Privada",
     "cidades": [
       "Curitiba",
@@ -487,6 +492,7 @@ const INSTITUTIONS = {
   },
   "unicesumar": {
     "nome": "UniCesumar",
+    "imagem": "https://static.wixstatic.com/media/f94a8b_9aca85233936467b954d5a00b985ae5c~mv2.png/v1/fill/w_420,h_315,al_c,lg_1,q_85/f94a8b_9aca85233936467b954d5a00b985ae5c~mv2.png",
     "tipo": "Privada",
     "cidades": [
       "Maringá",
@@ -508,6 +514,7 @@ const INSTITUTIONS = {
   },
   "unicuritiba": {
     "nome": "Unicuritiba",
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_6oBMWAmnUXgMTO5vCXxXVk9hR71wPrqtAQrGR3m_45oybqG1TcAHJpp2&s=10",
     "nomeCompleto": "Unicuritiba / Grupo Ânima",
     "tipo": "Privada",
     "cidades": [
@@ -517,6 +524,7 @@ const INSTITUTIONS = {
   },
   "utp": {
     "nome": "UTP",
+    "imagem": "https://posdigital.utp.br/images/logos/logo-header.svg",
     "nomeCompleto": "Universidade Tuiuti do Paraná",
     "tipo": "Privada",
     "cidades": [
@@ -526,6 +534,7 @@ const INSTITUTIONS = {
   },
   "camporeal": {
     "nome": "Campo Real / UCP",
+    "imagem": "https://laranjeiras.camporeal.edu.br/content/uploads/2025/12/logo.svg",
     "tipo": "Privada",
     "cidades": [
       "Guarapuava",
@@ -535,6 +544,7 @@ const INSTITUTIONS = {
   },
   "anhanguera": {
     "nome": "Anhanguera",
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5CNqXqqMdLOTHwMbo_XMNj5Uch4uGe-vnrhfnTDc4DheWPMm1BymH0Pk&s=10",
     "tipo": "Privada",
     "cidades": [
       "Curitiba",
@@ -556,6 +566,7 @@ const INSTITUTIONS = {
   },
   "unip": {
     "nome": "UNIP",
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKZ7mIeePOQiaZhPMGLVtjwDYd1JleS84mwwC3WrHM_JFVT8ycNh8alk3m&s=10",
     "tipo": "Privada",
     "cidades": [
       "Curitiba",
@@ -573,6 +584,7 @@ const INSTITUTIONS = {
   },
   "integrado": {
     "nome": "Centro Universitário Integrado",
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjSDZ1EhBQVyiigGb2QjrvIHCPrKmkzW2pkpnjSf1EXAGaE3EnXhhX2Qg&s=10",
     "tipo": "Privada",
     "cidades": [
       "Campo Mourão"
@@ -581,6 +593,7 @@ const INSTITUTIONS = {
   },
   "unimater": {
     "nome": "Mater Dei / Unimater",
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2iIIk31Fqsmc86DsLZa8aj3KzeQXRI2iOneSxFLOk3Q&s=10",
     "tipo": "Privada",
     "cidades": [
       "Pato Branco"
@@ -589,6 +602,7 @@ const INSTITUTIONS = {
   },
   "unidep": {
     "nome": "Unidep",
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMWNkBB9vUSR0nIetwGK8PaJaVM1XHa123ESGLgkJDew&s=10",
     "tipo": "Privada",
     "cidades": [
       "Pato Branco"
@@ -597,6 +611,7 @@ const INSTITUTIONS = {
   },
   "fpp": {
     "nome": "Faculdades Pequeno Príncipe (FPP)",
+    "imagem": "https://fpp.edu.br/wp-content/themes/agencia-wdk/assets/img/faculdades-pequeno-principe.png",
     "tipo": "Privada",
     "cidades": [
       "Curitiba"
@@ -605,6 +620,7 @@ const INSTITUTIONS = {
   },
   "bagozzi": {
     "nome": "Faculdade Bagozzi",
+    "imagem": "https://presencial.grancursosonline.com.br/wp-content/themes/gran-faculdade/assets/img/logo-gran-faculdade.svg",
     "tipo": "Privada",
     "cidades": [
       "Curitiba"
@@ -613,6 +629,7 @@ const INSTITUTIONS = {
   },
   "claretiano": {
     "nome": "Claretiano",
+    "imagem": "https://claretiano.edu.br/assets/svg/claretiano-b336c71fb66f783d32d70ae45ee1b45f95131e8678018ffdb53866159f9acdb5.svg",
     "tipo": "Privada",
     "cidades": [
       "Curitiba",
@@ -622,6 +639,7 @@ const INSTITUTIONS = {
   },
   "uniandrade": {
     "nome": "Uniandrade",
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpKCN65lqyrTJUQlj6UQVNUVQIUAahydIR27m3XIemvA&s",
     "tipo": "Privada",
     "cidades": [
       "Curitiba"
@@ -630,14 +648,17 @@ const INSTITUTIONS = {
   },
   "senac": {
     "nome": "Senac PR",
+    "imagem": "https://www.pr.senac.br/images/topo_site_bl1_2018.png",
     "tipo": "Privada",
     "cidades": [
-      "Diversos polos no Paraná"
+      "Diversos polos no Paraná",
+      "Foz do Iguaçu"
     ],
     "bio": "Instituição privada de ensino superior com atuação em Diversos polos no Paraná, conforme os cursos informados neste site. Confirme no site oficial os cursos, campi e condições de ingresso."
   },
   "uninga": {
     "nome": "Uningá",
+    "imagem": "https://uninga.br/wp-content/themes/uninga/assets/img/logo_uninga.svg",
     "tipo": "Privada",
     "cidades": [
       "Maringá"
@@ -646,6 +667,7 @@ const INSTITUTIONS = {
   },
   "iped": {
     "nome": "Faculdade IPED",
+    "imagem": "https://www.iped.com.br/_img/logo.svg",
     "tipo": "Privada",
     "cidades": [
       "Curitiba",
@@ -655,6 +677,7 @@ const INSTITUTIONS = {
   },
   "unopar": {
     "nome": "Unopar",
+    "imagem": "https://portalinstitucional-assets.azureedge.net/strapi/assets/unopar_8f493bde5b.png",
     "nomeCompleto": "Unopar — Universidade Norte do Paraná",
     "tipo": "Privada",
     "cidades": [
@@ -664,6 +687,7 @@ const INSTITUTIONS = {
   },
   "unifael": {
     "nome": "UniFAEL",
+    "imagem": "https://fael.edu.br/SPA/img/logo-header.d6cfd4b8.png",
     "nomeCompleto": "UniFAEL — Centro Universitário FAEL",
     "tipo": "Privada",
     "cidades": [
@@ -673,6 +697,7 @@ const INSTITUTIONS = {
   },
   "unisenai": {
     "nome": "UniSenai/PR",
+    "imagem": "https://unisenaipr.com.br/documents/d/unisenai/unisenai-logo-svg?download=true",
     "nomeCompleto": "UniSenai/PR — Centro Universitário SENAI Paraná",
     "tipo": "Privada",
     "cidades": [
@@ -681,7 +706,7 @@ const INSTITUTIONS = {
     "bio": "Instituição de ensino superior particular com oferta de cursos de graduação no Paraná. (Texto de apresentação a atualizar.)"
   }
 };
-const PUBLICAS_ORDER = ["unioeste","unila","ufpr","utfpr","ifpr","uffs","uab","uespar","uel","uem","uepg","unicentro","uenp","udesc"];
+const PUBLICAS_ORDER = ["unioeste","unila","ufpr","utfpr","ifpr","uffs","uab","uespar","uel","uem","uepg","unicentro","uenp"];
 const PRIVADAS_ORDER = ["fag","univel","unipar","pucpr","udc","uniamerica","uninter","cruzeirodosul","positivo","uniguacu","unimeo","estacio","santacruz","cesufoz","unificadasfoz","fasul","fama","isepe","fae","unicesumar","unicuritiba","utp","camporeal","anhanguera","unip","integrado","unimater","unidep","fpp","bagozzi","claretiano","uniandrade","senac","uninga","iped","unopar","unifael","unisenai"];
 const COURSES = [
   {
@@ -2307,14 +2332,6 @@ const COURSES = [
       {
         "instId": "uenp",
         "cidade": "Cornélio Procópio",
-        "duracao": "4 anos",
-        "preco": "Gratuito",
-        "precoOrdem": 0,
-        "modalidade": "Presencial"
-      },
-      {
-        "instId": "udesc",
-        "cidade": "Florianópolis",
         "duracao": "4 anos",
         "preco": "Gratuito",
         "precoOrdem": 0,
@@ -9878,6 +9895,7 @@ const COURSES = [
     "id": "logistica",
     "nome": "Logística (Tecnólogo)",
     "icon": "producao",
+    "imagem": "https://repositorio.uniube.br/server/api/core/bitstreams/fa420c00-0692-4b7c-a96f-f2a637dd2368/content",
     "resumo": "Curso superior de tecnologia voltado à gestão do fluxo de materiais, estoques, transporte e distribuição. Prepara profissionais para organizar a cadeia de suprimentos de empresas industriais, comerciais e de serviços.",
     "profissoes": [
       "Analista de Logística",
